@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fearfully Wonderfully</title>
+  <meta name="description" content="Biblical encouragement for women in every season. Links from Fearfully Wonderfully.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* Brand guide, Edition One: cream ground, champagne gold frame, blush accent, sage support, ink type. */
+    :root {
+      --cream: #FDFCFA;
+      --ink: #26221F;
+      --gold: #C08A5E;
+      --blush: #E8A29B;
+      --petal: #F7CFC9;
+      --sage: #9FB493;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      background: var(--cream);
+      color: var(--ink);
+      margin: 0;
+      min-height: 100vh;
+      padding: 56px 18px 40px;
+      display: flex;
+      justify-content: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+    /* Primary logo from the brand folder: wreath, name and Psalm 139:14 in one mark. */
+    .logo {
+      display: block;
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+      margin: 0 auto 18px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+    .tag {
+      font-size: 1.12rem;
+      line-height: 1.5;
+      margin: 0 0 6px;
+    }
+    .verse {
+      font-style: italic;
+      font-size: 1rem;
+      margin: 0 0 30px;
+    }
+    a.btn {
+      display: block;
+      background: var(--petal);
+      color: var(--ink);
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 999px;
+      margin: 12px 0;
+      font-weight: 500;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+      transition: background 0.2s ease;
+    }
+    a.btn:hover,
+    a.btn:focus-visible {
+      background: var(--blush);
+    }
+    a.btn.sage {
+      background: var(--sage);
+    }
+    a.btn.sage:hover,
+    a.btn.sage:focus-visible {
+      background: #8ca57f;
+    }
+    footer {
+      margin-top: 36px;
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 class="sr-only">Fearfully Wonderfully</h1>
+    <svg class="logo" role="img" aria-label="Fearfully Wonderfully, Psalm 139:14, with a gold wreath of blush flowers and sage leaves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1080" viewBox="0 0 1080 1080" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2Njc2NWZiMy00OGZhLTRjZTQtODk3ZC1mODI4NjY5NWM0YmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaD/OcDs6O3SPIi13WRV0EIgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMWNhMjgyMy0wOGY4LTQwMmMtODQyMC0zZDEwNjU0MzkyYzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoYgwSSPUtdYduG3hM2XVHHQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtAVcSNQOp+YhrQjF+pL1UsUY9bGZjVTAUC8Xvr2U7I2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaF623QLQMCTst8dFgSkfnXgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCCuWUMZj3mZt5dHs6k4v0O7w3MVCq4iyxxh8+sA2bQ3yWRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBjFZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY2NzY1ZmIzLTQ4ZmEtNGNlNC04OTdkLWY4Mjg2Njk1YzRiYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRiZjc2ODBhLWVjODgtNDNlMy05ZjRhLTY4NjljYTEzODlhNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC0BVxI1A6n5iGtCMX6kvVSxRj1sZmNVMBQLxe+vZTsjaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggvhU1a1NgZfXbJ/a08WOHvgA9c4qsiAFcbVI0yGqD8OqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2tkeyqBnu7QpQdSUivHXtUQP65nSqwXu9YL8+aCFZE90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLVJucS6KKImlt7PHubTJ+nJTlz9AMOwqFD8h4FKGeNUcBLdcWh0bq7woKF2Pf13SlDvcEx40INuLm3U7qXyKvg=</c2pa:manifest></metadata>
+  
+  <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e6c9a4"></stop>
+        <stop offset="0.35" stop-color="#c08a5e"></stop>
+        <stop offset="0.62" stop-color="#e2b78d"></stop>
+        <stop offset="1" stop-color="#b0764c"></stop>
+      </linearGradient>
+      <linearGradient id="leafA" x1="0" y1="0" x2="1" y2="0.6">
+        <stop offset="0" stop-color="#c8d6bd"></stop>
+        <stop offset="0.55" stop-color="#9fb493"></stop>
+        <stop offset="1" stop-color="#74896a"></stop>
+      </linearGradient>
+      <linearGradient id="leafB" x1="0" y1="0" x2="1" y2="0.6">
+        <stop offset="0" stop-color="#c4d5c9"></stop>
+        <stop offset="0.55" stop-color="#93ab9c"></stop>
+        <stop offset="1" stop-color="#63806f"></stop>
+      </linearGradient>
+      <radialGradient id="petalDeep" cx="0.5" cy="0.95" r="1.05">
+        <stop offset="0" stop-color="#fbdcd6"></stop>
+        <stop offset="0.45" stop-color="#efaea6"></stop>
+        <stop offset="1" stop-color="#d97f77"></stop>
+      </radialGradient>
+      <radialGradient id="petalSoft" cx="0.5" cy="0.95" r="1.05">
+        <stop offset="0" stop-color="#fdece8"></stop>
+        <stop offset="0.45" stop-color="#f7cfc9"></stop>
+        <stop offset="1" stop-color="#e8a29b"></stop>
+      </radialGradient>
+      <radialGradient id="petalCream" cx="0.5" cy="0.95" r="1.05">
+        <stop offset="0" stop-color="#fffbf8"></stop>
+        <stop offset="0.5" stop-color="#f6ebe1"></stop>
+        <stop offset="1" stop-color="#e2c8b6"></stop>
+      </radialGradient>
+
+      <path id="petalD" fill="url(#petalDeep)" d="M0,0 C-25,-13 -29,-58 -12,-88 C-4,-99 4,-99 12,-88 C29,-58 25,-13 0,0 Z"></path>
+      <path id="petalS" fill="url(#petalSoft)" d="M0,0 C-25,-13 -29,-58 -12,-88 C-4,-99 4,-99 12,-88 C29,-58 25,-13 0,0 Z"></path>
+      <path id="petalC" fill="url(#petalCream)" d="M0,0 C-25,-13 -29,-58 -12,-88 C-4,-99 4,-99 12,-88 C29,-58 25,-13 0,0 Z"></path>
+      <path id="leafGA" fill="url(#leafA)" d="M0,0 C36,-21 94,-24 132,0 C94,24 36,21 0,0 Z"></path>
+      <path id="leafGB" fill="url(#leafB)" d="M0,0 C36,-21 94,-24 132,0 C94,24 36,21 0,0 Z"></path>
+      <path id="budD" fill="url(#petalDeep)" d="M0,4 C-8.5,-8 -10,-33 0,-46 C10,-33 8.5,-8 0,4 Z"></path>
+      <path id="budS" fill="url(#petalSoft)" d="M0,4 C-8.5,-8 -10,-33 0,-46 C10,-33 8.5,-8 0,4 Z"></path>
+      <path id="heart" fill="url(#petalSoft)" stroke="#dc9698" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M-1.5,27 C-11,14 -34,4 -36,-13 C-38,-28 -25,-38 -12,-34 C-5,-32 -1,-25 1,-19 C3.5,-25 8,-32 15.5,-34 C29,-37 39,-26 35.5,-11 C32,4 9,15 -1.5,27"></path>
+
+      <g id="heartCross">
+        <use href="#heart" xlink:href="#heart"></use>
+      </g>
+
+      <g id="bloomD">
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(0) scale(0.98)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(40) scale(0.92)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(80) scale(1)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(120) scale(0.9)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(160) scale(0.97)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(200) scale(0.93)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(240) scale(1)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(280) scale(0.9)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(320) scale(0.95)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(22) scale(0.66)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(74) scale(0.7)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(126) scale(0.64)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(178) scale(0.69)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(230) scale(0.65)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(282) scale(0.71)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(330) scale(0.67)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(48) scale(0.42)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(108) scale(0.45)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(168) scale(0.4)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(228) scale(0.44)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(288) scale(0.41)"></use>
+        <use href="#petalD" xlink:href="#petalD" transform="rotate(348) scale(0.43)"></use>
+        <circle cx="-6" cy="-8" r="4" fill="#a2764a"></circle>
+        <circle cx="7" cy="-11" r="3.4" fill="#a2764a"></circle>
+        <circle cx="0" cy="2" r="3.6" fill="#8f6339"></circle>
+        <circle cx="-10" cy="4" r="3" fill="#a2764a"></circle>
+        <circle cx="9" cy="3" r="3.2" fill="#8f6339"></circle>
+      </g>
+
+      <g id="bloomS">
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(12) scale(0.98)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(52) scale(0.92)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(92) scale(1)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(132) scale(0.9)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(172) scale(0.97)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(212) scale(0.93)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(252) scale(1)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(292) scale(0.9)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(332) scale(0.95)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(34) scale(0.66)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(86) scale(0.7)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(138) scale(0.64)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(190) scale(0.69)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(242) scale(0.65)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(294) scale(0.71)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(60) scale(0.42)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(120) scale(0.45)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(180) scale(0.4)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(240) scale(0.44)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(300) scale(0.41)"></use>
+        <circle cx="-5" cy="-7" r="3.6" fill="#b08557"></circle>
+        <circle cx="6" cy="-10" r="3.2" fill="#b08557"></circle>
+        <circle cx="1" cy="3" r="3.4" fill="#9a6f45"></circle>
+        <circle cx="-9" cy="4" r="2.8" fill="#b08557"></circle>
+      </g>
+
+      <g id="bloomC">
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(6) scale(0.98)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(51) scale(0.93)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(96) scale(1)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(141) scale(0.9)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(186) scale(0.97)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(231) scale(0.92)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(276) scale(1)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(321) scale(0.91)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(28) scale(0.62)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(88) scale(0.66)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(148) scale(0.6)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(208) scale(0.65)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(268) scale(0.61)"></use>
+        <use href="#petalC" xlink:href="#petalC" transform="rotate(328) scale(0.64)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(64) scale(0.38)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(154) scale(0.4)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(244) scale(0.37)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(334) scale(0.39)"></use>
+        <circle cx="-4" cy="-6" r="3.4" fill="#c39a68"></circle>
+        <circle cx="6" cy="-9" r="3" fill="#c39a68"></circle>
+        <circle cx="1" cy="3" r="3.2" fill="#ab7f4e"></circle>
+      </g>
+
+      <g id="sprigA">
+        <path d="M0,0 C96,12 206,42 300,90" fill="none" stroke="#8ea37e" stroke-width="3.8" stroke-linecap="round"></path>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(40,2) rotate(-36) scale(0.62)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(84,7) rotate(51) scale(0.58)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(126,16) rotate(-23) scale(0.54)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(168,28) rotate(57) scale(0.5)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(206,42) rotate(-13) scale(0.44)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(242,59) rotate(63) scale(0.38)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(272,74) rotate(-2) scale(0.32)"></use>
+        <use href="#leafGA" xlink:href="#leafGA" transform="translate(298,89) rotate(39) scale(0.26)"></use>
+      </g>
+
+      <g id="sprigB">
+        <path d="M0,0 C94,11 202,40 296,86" fill="none" stroke="#7f9585" stroke-width="3.2" stroke-linecap="round"></path>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(34,1) rotate(-30) scale(0.58)"></use>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(78,6) rotate(45) scale(0.54)"></use>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(120,14) rotate(-17) scale(0.5)"></use>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(162,26) rotate(52) scale(0.46)"></use>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(200,39) rotate(-7) scale(0.4)"></use>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(238,56) rotate(57) scale(0.34)"></use>
+        <use href="#leafGB" xlink:href="#leafGB" transform="translate(272,73) rotate(4) scale(0.28)"></use>
+      </g>
+
+      <g id="leafP">
+        <use href="#leafGA" xlink:href="#leafGA"></use>
+        <path d="M10,0 C44,-6 92,-6 122,-1" fill="none" stroke="#eaf0e3" stroke-width="2.4" stroke-linecap="round" opacity="0.8"></path>
+      </g>
+      <g id="leafQ">
+        <use href="#leafGB" xlink:href="#leafGB"></use>
+        <path d="M10,0 C44,-6 92,-6 122,-1" fill="none" stroke="#eaf0e3" stroke-width="2.4" stroke-linecap="round" opacity="0.8"></path>
+      </g>
+
+      <g id="blossom">
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(0)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(72)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(144)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(216)"></use>
+        <use href="#petalS" xlink:href="#petalS" transform="rotate(288)"></use>
+        <circle r="9" fill="#dcae6c"></circle>
+        <circle cx="-5" cy="-4" r="3" fill="#b98346"></circle>
+        <circle cx="5" cy="-2" r="2.6" fill="#b98346"></circle>
+        <circle cx="0" cy="5" r="2.6" fill="#b98346"></circle>
+      </g>
+
+      <g id="garland">
+        <use href="#sprigA" xlink:href="#sprigA" transform="rotate(184) translate(0,-372) rotate(-6) scale(0.9)"></use>
+        <use href="#sprigB" xlink:href="#sprigB" transform="rotate(212) translate(0,-366) rotate(-4) scale(0.78)"></use>
+        <use href="#sprigA" xlink:href="#sprigA" transform="rotate(244) translate(0,-370) rotate(-6) scale(0.84)"></use>
+        <use href="#sprigB" xlink:href="#sprigB" transform="rotate(276) translate(0,-362) rotate(-4) scale(0.7)"></use>
+
+        <use href="#budS" xlink:href="#budS" transform="rotate(190) translate(0,-406) rotate(16) scale(0.66)"></use>
+        <use href="#budD" xlink:href="#budD" transform="rotate(236) translate(0,-404) rotate(12) scale(0.6)"></use>
+        <use href="#budS" xlink:href="#budS" transform="rotate(292) translate(0,-396) rotate(16) scale(0.52)"></use>
+
+        <use href="#bloomD" xlink:href="#bloomD" transform="rotate(196) translate(0,-358) scale(0.4)"></use>
+        <use href="#bloomS" xlink:href="#bloomS" transform="rotate(224) translate(0,-368) scale(0.32)"></use>
+        <use href="#bloomD" xlink:href="#bloomD" transform="rotate(254) translate(0,-360) scale(0.36)"></use>
+        <use href="#bloomC" xlink:href="#bloomC" transform="rotate(286) translate(0,-354) scale(0.28)"></use>
+      </g>
+
+      <g id="wordmark">
+        <text x="0" y="-52" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-size="94" fill="#26221f">Fearfully</text>
+        <text x="0" y="48" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-size="94" fill="#26221f">Wonderfully</text>
+        <rect x="-268" y="111.1" width="96" height="1.8" fill="url(#gold)"></rect>
+        <text x="5" y="122" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="29" letter-spacing="9.6" fill="#45403a">PSALM 139:14</text>
+        <rect x="172" y="111.1" width="96" height="1.8" fill="url(#gold)"></rect>
+        <use href="#heartCross" xlink:href="#heartCross" transform="translate(0,196) scale(0.85)"></use>
+      </g>
+      <g id="wreathThird">
+        <path d="M-150,260 A300,300 0 0 1 -150,-260" fill="none" stroke="url(#gold)" stroke-width="4"></path>
+        <use href="#sprigA" xlink:href="#sprigA" transform="rotate(222) translate(0,-306) rotate(-6) scale(0.66)"></use>
+        <use href="#sprigB" xlink:href="#sprigB" transform="rotate(252) translate(0,-302) rotate(-4) scale(0.58)"></use>
+        <use href="#sprigA" xlink:href="#sprigA" transform="rotate(284) translate(0,-306) rotate(-6) scale(0.62)"></use>
+        <use href="#budS" xlink:href="#budS" transform="rotate(216) translate(0,-338) rotate(14) scale(0.5)"></use>
+        <use href="#budD" xlink:href="#budD" transform="rotate(310) translate(0,-332) rotate(14) scale(0.44)"></use>
+        <use href="#bloomD" xlink:href="#bloomD" transform="rotate(232) translate(0,-296) scale(0.3)"></use>
+        <use href="#bloomS" xlink:href="#bloomS" transform="rotate(262) translate(0,-300) scale(0.24)"></use>
+        <use href="#bloomD" xlink:href="#bloomD" transform="rotate(296) translate(0,-294) scale(0.26)"></use>
+      </g>
+    </defs>
+  <g transform="translate(540,540) scale(0.92)">
+    <circle cx="-12" cy="12" r="358" fill="none" stroke="#d9b795" stroke-width="2" opacity="0.6"></circle>
+    <circle r="360" fill="none" stroke="url(#gold)" stroke-width="4.5"></circle>
+    <use href="#garland" xlink:href="#garland"></use>
+    <use href="#wordmark" xlink:href="#wordmark"></use>
+  </g>
+</svg>
+
+    <p class="tag">Biblical encouragement for women in every season.<br>For the waiting, the weary &amp; the everyday.</p>
+    <p class="verse">&ldquo;I praise You, for I am fearfully and wonderfully made.&rdquo;</p>
+
+    <!-- Add each link as one line, like the Instagram one below. Use class "btn sage" for a second accent. -->
+    <a class="btn" href="https://www.instagram.com/fearfullywonderfully.co/">Follow on Instagram</a>
+    <a class="btn sage" href="https://www.facebook.com/1344295695441601">Find us on Facebook</a>
+
+    <!-- LINKS PENDING: add more <a class="btn"> lines here once the destinations are confirmed. -->
+
+    <footer>Fearfully &amp; Wonderfully</footer>
+  </main>
+</body>
+</html>
